@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+  <title id="title">AGENTFORENSIC</title>
+  <desc id="description">A forensic shield with fingerprint ridges, connected agent nodes, a hash chain, and magnifying ring.</desc>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M600 70 860 164v205c0 173-101 300-260 372-159-72-260-199-260-372V164L600 70Z"
+          fill="#12161C" stroke="#1B365D" stroke-width="18"/>
+    <path d="M600 105 824 186v180c0 151-87 262-224 327-137-65-224-176-224-327V186l224-81Z"
+          fill="none" stroke="#E8EAED" stroke-opacity=".24" stroke-width="3"/>
+
+    <g fill="none" stroke="#E8EAED" stroke-width="10">
+      <path d="M516 260c-48 31-77 82-77 140 0 36 10 69 29 96"/>
+      <path d="M548 235c-70 16-119 80-119 156 0 48 14 90 41 124"/>
+      <path d="M582 222c-81 0-145 69-145 158 0 63 20 111 53 148"/>
+      <path d="M617 225c-60-9-109 6-148 43"/>
+      <path d="M652 242c-40-20-80-27-116-19"/>
+      <path d="M475 310c28-35 68-54 109-54 57 0 103 43 103 99 0 41-17 77-45 106"/>
+      <path d="M492 348c21-28 52-43 85-43 39 0 70 29 70 67 0 39-17 68-42 94"/>
+      <path d="M522 374c12-16 31-25 52-25 21 0 37 16 37 37 0 28-13 48-31 66"/>
+      <path d="M468 408c4 55 25 101 62 135"/>
+      <path d="M503 441c6 47 26 81 56 108"/>
+      <path d="M548 471c5 29 17 51 36 70"/>
+      <path d="M675 399c-3 81-41 139-94 183"/>
+    </g>
+
+    <g fill="none" stroke="#2E7D32" stroke-width="8">
+      <path d="M490 566 535 604 600 574 665 604 710 566"/>
+      <path d="M506 628 545 662 600 638 655 662 694 628"/>
+    </g>
+    <g fill="#12161C" stroke="#E8EAED" stroke-width="6">
+      <circle cx="490" cy="566" r="16"/>
+      <circle cx="600" cy="574" r="16"/>
+      <circle cx="710" cy="566" r="16"/>
+    </g>
+    <g fill="#2E7D32">
+      <circle cx="535" cy="604" r="7"/>
+      <circle cx="665" cy="604" r="7"/>
+      <circle cx="545" cy="662" r="7"/>
+      <circle cx="655" cy="662" r="7"/>
+    </g>
+
+    <g transform="rotate(-12 720 342)">
+      <circle cx="710" cy="330" r="83" fill="#12161C" fill-opacity=".94" stroke="#E8EAED" stroke-width="13"/>
+      <circle cx="710" cy="330" r="66" fill="none" stroke="#1B365D" stroke-width="5"/>
+      <path d="m769 390 72 72" stroke="#E8EAED" stroke-width="24"/>
+      <path d="m771 392 68 68" stroke="#1B365D" stroke-width="12"/>
+      <path d="m672 330 24-23 23 15 29-28" fill="none" stroke="#2E7D32" stroke-width="6"/>
+      <g fill="#E8EAED">
+        <circle cx="672" cy="330" r="6"/>
+        <circle cx="719" cy="322" r="6"/>
+        <circle cx="748" cy="294" r="6"/>
+      </g>
+    </g>
+  </g>
+
+  <text x="600" y="790" fill="#E8EAED" font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="49" font-weight="700" letter-spacing="8" text-anchor="middle">AGENTFORENSIC</text>
+  <text x="600" y="836" fill="#E8EAED" fill-opacity=".72" font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="18" font-weight="500" letter-spacing="4.2" text-anchor="middle">FORENSIC READINESS &amp; ATTRIBUTION SUITE</text>
+</svg>

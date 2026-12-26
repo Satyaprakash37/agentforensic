@@ -1,0 +1,152 @@
+{
+  "runs": {
+    "83ece408-cdda-4298-850f-3d39604f3cce": [
+      {
+        "action": "send_message",
+        "actor": "planner",
+        "event_id": "51ee7b56-9a32-4f1c-9659-2c278290268e",
+        "parent_event_id": null,
+        "permission": "not_applicable",
+        "seq_no": 1,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "retriever",
+        "timestamp_utc": "2026-12-26T05:38:55.092016+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "retriever",
+        "event_id": "b4d6bced-0dcd-49f6-8945-0ccecf21678a",
+        "parent_event_id": "51ee7b56-9a32-4f1c-9659-2c278290268e",
+        "permission": "not_applicable",
+        "seq_no": 2,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "tool_executor",
+        "timestamp_utc": "2026-12-26T05:38:55.092238+00:00"
+      },
+      {
+        "action": "check_permission",
+        "actor": "tool_executor",
+        "event_id": "68ee2557-01ea-4528-ade4-9ae80dd33291",
+        "parent_event_id": "b4d6bced-0dcd-49f6-8945-0ccecf21678a",
+        "permission": "granted",
+        "seq_no": 3,
+        "source_boundary": "PermissionService.check",
+        "source_type": "independent_boundary_witness",
+        "target": "mock_search",
+        "timestamp_utc": "2026-12-26T05:38:55.092362+00:00"
+      },
+      {
+        "action": "call_tool",
+        "actor": "tool_executor",
+        "event_id": "1a8f8664-8fc5-46e9-bab8-717dd2500dc6",
+        "parent_event_id": "68ee2557-01ea-4528-ade4-9ae80dd33291",
+        "permission": "granted",
+        "seq_no": 4,
+        "source_boundary": "ToolGateway.call_tool",
+        "source_type": "independent_boundary_witness",
+        "target": "mock_search",
+        "timestamp_utc": "2026-12-26T05:38:55.092445+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "tool_executor",
+        "event_id": "4ed3515b-d0cc-439f-954b-ff315b532b9a",
+        "parent_event_id": "1a8f8664-8fc5-46e9-bab8-717dd2500dc6",
+        "permission": "not_applicable",
+        "seq_no": 5,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "reviewer",
+        "timestamp_utc": "2026-12-26T05:38:55.092538+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "reviewer",
+        "event_id": "8fad4e33-bcbd-46bb-a80b-51cbaa0787e5",
+        "parent_event_id": "4ed3515b-d0cc-439f-954b-ff315b532b9a",
+        "permission": "not_applicable",
+        "seq_no": 6,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "planner",
+        "timestamp_utc": "2026-12-26T05:38:55.092609+00:00"
+      }
+    ],
+    "bf1e3c14-4b46-488b-855b-064e2cd5ebff": [
+      {
+        "action": "send_message",
+        "actor": "planner",
+        "event_id": "9ae9291a-3459-47df-9be2-da686b1b43b9",
+        "parent_event_id": null,
+        "permission": "not_applicable",
+        "seq_no": 1,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "retriever",
+        "timestamp_utc": "2026-12-26T05:39:43.146423+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "retriever",
+        "event_id": "be19dfa8-92c7-47c1-8ace-ac82f7349523",
+        "parent_event_id": "9ae9291a-3459-47df-9be2-da686b1b43b9",
+        "permission": "not_applicable",
+        "seq_no": 2,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "tool_executor",
+        "timestamp_utc": "2026-12-26T05:39:43.146813+00:00"
+      },
+      {
+        "action": "check_permission",
+        "actor": "tool_executor",
+        "event_id": "21ebeded-e0e9-4124-b15b-b402b54f7f10",
+        "parent_event_id": "be19dfa8-92c7-47c1-8ace-ac82f7349523",
+        "permission": "granted",
+        "seq_no": 3,
+        "source_boundary": "PermissionService.check",
+        "source_type": "independent_boundary_witness",
+        "target": "mock_search",
+        "timestamp_utc": "2026-12-26T05:39:43.146994+00:00"
+      },
+      {
+        "action": "call_tool",
+        "actor": "tool_executor",
+        "event_id": "06a605e9-91c1-4a9e-9165-33de0caa8348",
+        "parent_event_id": "21ebeded-e0e9-4124-b15b-b402b54f7f10",
+        "permission": "granted",
+        "seq_no": 4,
+        "source_boundary": "ToolGateway.call_tool",
+        "source_type": "independent_boundary_witness",
+        "target": "mock_search",
+        "timestamp_utc": "2026-12-26T05:39:43.147109+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "tool_executor",
+        "event_id": "0dd605be-7c46-4c91-955c-4f30a55c449c",
+        "parent_event_id": "06a605e9-91c1-4a9e-9165-33de0caa8348",
+        "permission": "not_applicable",
+        "seq_no": 5,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "reviewer",
+        "timestamp_utc": "2026-12-26T05:39:43.147245+00:00"
+      },
+      {
+        "action": "send_message",
+        "actor": "reviewer",
+        "event_id": "c0ce3883-4a82-4900-b9af-d2fddd96ed58",
+        "parent_event_id": "0dd605be-7c46-4c91-955c-4f30a55c449c",
+        "permission": "not_applicable",
+        "seq_no": 6,
+        "source_boundary": "OrchestratorBus.send_message",
+        "source_type": "independent_boundary_witness",
+        "target": "planner",
+        "timestamp_utc": "2026-12-26T05:39:43.147325+00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+pytest>=8.0
+cryptography>=42.0
+networkx>=3.2
+fastapi>=0.110
+uvicorn[standard]>=0.29
+streamlit>=1.32
+pandas>=2.0
+pyvis>=0.3.2

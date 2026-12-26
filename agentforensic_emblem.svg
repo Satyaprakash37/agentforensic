@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="shield-metal" x1="290" y1="150" x2="850" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#344252"/>
+      <stop offset=".42" stop-color="#172334"/>
+      <stop offset="1" stop-color="#0E141D"/>
+    </linearGradient>
+    <linearGradient id="shield-rim" x1="310" y1="160" x2="810" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#718092"/>
+      <stop offset=".45" stop-color="#263D5B"/>
+      <stop offset="1" stop-color="#566273"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="542" y1="288" x2="727" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B365D" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#111922" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="fingerprint" x1="407" y1="344" x2="697" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CE9EE"/>
+      <stop offset=".52" stop-color="#4BA7B8"/>
+      <stop offset="1" stop-color="#45A77A"/>
+    </linearGradient>
+    <linearGradient id="chain" x1="433" y1="673" x2="645" y2="755" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55B8C2"/>
+      <stop offset="1" stop-color="#43A977"/>
+    </linearGradient>
+    <filter id="shadow" x="147" y="70" width="906" height="930" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18"/>
+      <feOffset dy="18"/>
+      <feColorMatrix values="0 0 0 0 0.0157 0 0 0 0 0.0314 0 0 0 0 0.0549 0 0 0 .72 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feComposite in="SourceGraphic" in2="shadow" operator="over"/>
+    </filter>
+    <filter id="soft-accent" x="353" y="294" width="475" height="510" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <g opacity=".72" stroke="#31506B" stroke-width="3">
+    <path d="M217 365H305L344 326"/>
+    <path d="M194 428H281L326 473"/>
+    <path d="M983 352H882L824 410"/>
+    <path d="M1000 442H896L846 494"/>
+    <path d="M256 637H336L379 594"/>
+    <path d="M944 637H854L817 598"/>
+  </g>
+  <g fill="#51AEB8" stroke="#8BD4D6" stroke-width="2">
+    <circle cx="217" cy="365" r="7"/>
+    <circle cx="194" cy="428" r="7"/>
+    <circle cx="983" cy="352" r="7"/>
+    <circle cx="1000" cy="442" r="7"/>
+  </g>
+  <g fill="#3D9A70" stroke="#7AC99D" stroke-width="2">
+    <circle cx="256" cy="637" r="7"/>
+    <circle cx="944" cy="637" r="7"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M600 119L868 222V434C868 612 763 752 600 827C437 752 332 612 332 434V222L600 119Z" fill="url(#shield-rim)" stroke="#8390A0" stroke-width="5"/>
+    <path d="M600 144L842 237V431C842 592 748 718 600 790C452 718 358 592 358 431V237L600 144Z" fill="url(#shield-metal)" stroke="#1B365D" stroke-width="5"/>
+    <path d="M600 175L813 257V429C813 566 737 677 600 746C463 677 387 566 387 429V257L600 175Z" stroke="#526274" stroke-opacity=".62" stroke-width="2"/>
+  </g>
+
+  <g opacity=".5" stroke="#41607D" stroke-width="2">
+    <path d="M395 289H470L495 314"/>
+    <path d="M805 293H740L716 317"/>
+    <path d="M398 570H465L490 548"/>
+    <path d="M800 569H733L710 548"/>
+  </g>
+  <g fill="#4C9AA7">
+    <circle cx="395" cy="289" r="5"/>
+    <circle cx="805" cy="293" r="5"/>
+    <circle cx="398" cy="570" r="5"/>
+    <circle cx="800" cy="569" r="5"/>
+  </g>
+
+  <g filter="url(#soft-accent)" stroke="url(#fingerprint)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M513 373C473 398 447 443 447 494C447 522 453 546 464 568" stroke-width="9"/>
+    <path d="M540 350C478 366 430 423 430 492C430 530 440 563 458 591" stroke-width="8"/>
+    <path d="M573 340C500 342 440 402 417 474C400 528 413 582 442 622" stroke-width="7"/>
+    <path d="M608 344C541 330 478 356 439 407" stroke-width="7"/>
+    <path d="M643 360C594 338 547 342 508 357" stroke-width="6"/>
+    <path d="M467 409C489 382 519 369 548 367" stroke-width="7"/>
+    <path d="M478 442C498 416 527 400 557 397C605 393 644 428 648 475C651 511 638 537 617 560" stroke-width="8"/>
+    <path d="M504 458C517 440 538 429 559 428C591 427 615 449 615 480C615 509 604 532 586 552" stroke-width="8"/>
+    <path d="M533 477C539 466 550 459 561 459C575 459 585 470 583 484C581 501 574 516 563 528" stroke-width="8"/>
+    <path d="M473 493C474 546 498 581 524 606" stroke-width="8"/>
+    <path d="M506 531C513 556 527 575 544 592" stroke-width="7"/>
+    <path d="M551 555C556 569 564 580 574 590" stroke-width="7"/>
+    <path d="M636 557C622 584 605 605 584 623" stroke-width="7"/>
+    <path d="M473 624C506 651 545 662 584 656C617 651 647 633 668 607" stroke-width="7"/>
+  </g>
+
+  <g transform="rotate(-13 698 420)">
+    <circle cx="685" cy="412" r="91" fill="url(#lens)" stroke="#9AA7B6" stroke-width="13"/>
+    <circle cx="685" cy="412" r="77" stroke="#3F93A5" stroke-width="3" stroke-opacity=".9"/>
+    <path d="M746 478L823 555" stroke="#9AA7B6" stroke-width="27" stroke-linecap="round"/>
+    <path d="M752 484L819 551" stroke="#263646" stroke-width="15" stroke-linecap="round"/>
+    <path d="M631 384L654 365L680 378L706 352L730 370" stroke="#63C2C8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M631 437L654 418L678 431L700 408L726 424" stroke="#4EAA8B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#8BE0DE" stroke="#23475A" stroke-width="2">
+      <circle cx="631" cy="384" r="6"/>
+      <circle cx="680" cy="378" r="6"/>
+      <circle cx="730" cy="370" r="6"/>
+      <circle cx="631" cy="437" r="6"/>
+      <circle cx="678" cy="431" r="6"/>
+      <circle cx="726" cy="424" r="6"/>
+    </g>
+    <path d="M628 335C650 319 681 313 708 321" stroke="#C8D2DC" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="url(#chain)" stroke-width="13" stroke-linecap="round">
+    <path d="M512 691L481 722C461 742 429 742 409 722C389 702 389 670 409 650L454 605"/>
+    <path d="M688 691L719 722C739 742 771 742 791 722C811 702 811 670 791 650L746 605"/>
+    <path d="M474 682L536 620"/>
+    <path d="M726 682L664 620"/>
+  </g>
+  <path d="M516 666L684 666" stroke="#253647" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="600" cy="666" r="9" fill="#6AC4B0"/>
+  <circle cx="600" cy="666" r="3" fill="#D9F4E6"/>
+
+  <path d="M455 848H745" stroke="#344456" stroke-width="2"/>
+  <text x="600" y="903" fill="#DCE4EC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="49" font-weight="650" letter-spacing="7" text-anchor="middle">AGENTFORENSIC</text>
+  <text x="600" y="944" fill="#8291A1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="5" text-anchor="middle">INDEPENDENT BOUNDARY WITNESS</text>
+</svg>
